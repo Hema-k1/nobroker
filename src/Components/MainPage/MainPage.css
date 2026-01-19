@@ -1,0 +1,27 @@
+.content {
+  background: linear-gradient(to right, #1a1f5a, #2b2f77);
+  color: white;
+  padding: 60px 40px;
+  min-height: 70vh;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 40px;
+  border-radius: 12px;
+  width: 250px;
+  font-weight: bold;
+  cursor: pointer;
+}
